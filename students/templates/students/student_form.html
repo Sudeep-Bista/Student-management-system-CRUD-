@@ -1,0 +1,28 @@
+<h2>Student Form</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <input type="text"
+           name="name"
+           placeholder="Name"
+           value="{{ student.name|default:'' }}">
+
+    <br><br>
+
+    <input type="number"
+           name="age"
+           placeholder="Age"
+           value="{{ student.age|default:'' }}">
+
+    <br><br>
+
+    <input type="email"
+           name="email"
+           placeholder="Email"
+           value="{{ student.email|default:'' }}">
+
+    <br><br>
+
+    <button type="submit">Save</button>
+</form>
